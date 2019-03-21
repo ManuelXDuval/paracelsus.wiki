@@ -5,5 +5,5 @@
 From the 'More information' link, a new URL: https://www.fda.gov/Drugs/InformationOnDrugs/ucm129662.htm with the title “Approved Drug Products with Therapeutic Equivalence Evaluations (Orange Book)”. From that page, in the main pane, under the “Additional Resources” section, a link referred to as “Orange Book Data Files (compressed)  (ZIP - 708KB) ”.   The downloadable archive features 3 files: exclusivity.txt, patent.txt, and products.txt.
 
 ### From this same URL: https://www.fda.gov/Drugs/InformationOnDrugs/, the link below the Drugs@FDA Search also referred to as More information;
-From the More information link, a new URL: https://www.fda.gov/Drugs/InformationOnDrugs/ucm135821.htm .  From that page and main panel, under the “Additional Information” section a link referred to as Drugs@FDA Data Files 
+From the 'More information' link, a new URL: https://www.fda.gov/Drugs/InformationOnDrugs/ucm135821.htm .  From that page and main panel, under the “Additional Information” section a link referred to as Drugs@FDA Data Files 
 
