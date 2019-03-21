@@ -1,4 +1,3 @@
-Welcome to the Paracelsus wiki!
 ## Programmatic access and formatting of US FDA Orange Book data
 ### From this URL: https://www.fda.gov/Drugs/InformationOnDrugs/ two links:
 - Orange Book (Approved Drug Products with Therapeutic Equivalence Evaluations);
