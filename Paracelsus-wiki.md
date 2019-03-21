@@ -6,3 +6,4 @@ From the 'More information' link, a new URL: https://www.fda.gov/Drugs/Informati
 
 ### From this same URL: https://www.fda.gov/Drugs/InformationOnDrugs/, the link below the Drugs@FDA Search also referred to as More information;
 From the More information link, a new URL: https://www.fda.gov/Drugs/InformationOnDrugs/ucm135821.htm .  From that page and main panel, under the “Additional Information” section a link referred to as Drugs@FDA Data Files 
+
