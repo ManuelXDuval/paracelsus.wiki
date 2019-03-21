@@ -1,5 +1,5 @@
 ## Programmatic access and formatting of US FDA Orange Book data
-### From this URL: https://www.fda.gov/Drugs/InformationOnDrugs/ two links:
+### From this URL: [www.fda.gov/Drugs/InformationOnDrugs/](https://www.fda.gov/Drugs/InformationOnDrugs/){:target="_blank"} two links:
 - Orange Book (Approved Drug Products with Therapeutic Equivalence Evaluations);
 - More information;
 From the 'More information' link, a new URL: https://www.fda.gov/Drugs/InformationOnDrugs/ucm129662.htm with the title “Approved Drug Products with Therapeutic Equivalence Evaluations (Orange Book)”. From that page, in the main pane, under the “Additional Resources” section, a link referred to as “Orange Book Data Files (compressed)  (ZIP - 708KB) ”.   The downloadable archive features 3 files: exclusivity.txt, patent.txt, and products.txt.
