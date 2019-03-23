@@ -27,3 +27,6 @@ Type
 Applicant_Full_Name  
 
 Detail descriptions of these variables are posted at https://www.fda.gov/drugs/informationondrugs/ucm129689.htm#descriptions
+
+The Appl_Type attribute features two mutually exclusive values: "A" or "N".  
+"N" stands for New Drug Applications while "N" refers to generic (aka ANDA for Abbreviated New Drug Applications).  
