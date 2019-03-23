@@ -4,3 +4,24 @@ For some reasons, that list can be retrieved from two distinct resources:
 https://www.fda.gov/downloads/Drugs/InformationOnDrugs/UCM163762.zip
 and
 https://www.fda.gov/downloads/Drugs/InformationOnDrugs/UCM527389.zip
+
+The archive features three data files, i.e. 
+exclusivity.txt
+patent.txt
+products.txt
+
+As of March 2019, the products.txt table contains 36,771 entries, with the following list of attributes:
+Ingredient
+DF;Route
+Trade_Name
+Applicant
+Strength
+Appl_Type
+Appl_No
+Product_No
+TE_Code
+Approval_Date
+RLD
+RS
+Type
+Applicant_Full_Name
