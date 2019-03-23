@@ -25,3 +25,5 @@ RLD
 RS  
 Type  
 Applicant_Full_Name  
+
+Detail descriptions of these variables are posted at https://www.fda.gov/drugs/informationondrugs/ucm129689.htm#descriptions
