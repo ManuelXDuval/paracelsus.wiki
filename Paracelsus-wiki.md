@@ -10,7 +10,7 @@ exclusivity.txt
 patent.txt
 products.txt
 
-As of March 2019, the products.txt table contains 36,771 entries, with the following list of attributes:
+As of March 2019, the products.txt table contains 36,771 entries, with the following list of attributes:  
 Ingredient
 DF;Route
 Trade_Name
