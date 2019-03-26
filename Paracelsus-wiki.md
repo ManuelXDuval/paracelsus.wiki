@@ -32,5 +32,5 @@ Detail descriptions of these variables are posted at https://www.fda.gov/drugs/i
 The Appl_Type attribute features two mutually exclusive values: "A" or "N".  
 "N" stands for New Drug Applications while "N" refers to generic (aka ANDA for Abbreviated New Drug Applications).  
 
-**References** . 
+**References**<br />
 <ref>[PubChem Substance and Compound databases](https://doi.org/10.1093/nar/gkv951) Nucleic Acids Research, Volume 44, Issue D1, 04 January 2016.</ref>
