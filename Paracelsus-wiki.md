@@ -34,4 +34,4 @@ The Appl_Type attribute features two mutually exclusive values: "A" or "N".
 
 **References**<br />
 <ref>[PubChem Substance and Compound databases](https://doi.org/10.1093/nar/gkv951) Nucleic Acids Research, Vol. 44, Issue D1, 04 January 2016.</ref> .    
-<ref>[web services for programmatic access to chemical information in PubChem](http://doi: 10.1093/nar/gkv396) Nucleic Acids Research, 2015, Vol. 43, Web Server issue W605–W611</ref> . 
+<ref>[PUG-SOAP and PUG-REST: web services for programmatic access to chemical information in PubChem](https://doi.org/10.1093/nar/gkv396) Nucleic Acids Research, 2015, Vol. 43, Web Server issue W605–W611.</ref>
